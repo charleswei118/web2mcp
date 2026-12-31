@@ -20,6 +20,7 @@ const CASES = {
   arxiv_search: { query: "model context protocol", limit: 2 },
   holidays_list: { year: 2026, country: "US" },
   datamuse_words: { meaning: "ringing in the ears", limit: 3 },
+  pypi_package: { name: "requests" },
 };
 
 const remote = process.env.MCP_URL;

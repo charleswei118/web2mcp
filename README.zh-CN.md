@@ -77,6 +77,7 @@ npx -y @modelcontextprotocol/inspector --cli https://web2mcp.cwei59969.workers.d
 | `github_search_repos` / `github_repo` | GitHub 公开仓库（部署到 Workers 建议设置 `GITHUB_TOKEN`） |
 | `reader_read` | 任意网页转 Markdown |
 | `npm_package` / `npmstats_downloads` | npm 包信息与周下载量 |
+| `pypi_package` | PyPI Python 包版本与元数据 |
 | `arxiv_search` | 搜索 arXiv 论文 |
 | `holidays_list` | 各国法定节假日（按国家和年份，Nager.Date） |
 | `datamuse_words` | 按释义查英文单词（Datamuse） |

@@ -100,6 +100,7 @@ Not a fit if you need browser automation / logged-in scraping, or OAuth on behal
 | `github_search_repos`, `github_repo` | Public GitHub repositories (set `GITHUB_TOKEN` on Workers: shared IPs hit GitHub's anonymous limit) |
 | `reader_read` | Any web page → clean Markdown (Jina Reader) |
 | `npm_package`, `npmstats_downloads` | npm package info and weekly downloads |
+| `pypi_package` | Python package version and metadata from PyPI |
 | `arxiv_search` | Search arXiv research papers |
 | `holidays_list` | Public holidays by country and year (Nager.Date) |
 | `datamuse_words` | Find English words by meaning (Datamuse) |
